@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10051f"><meta name="description" content="A1Chat Live - تواصل، العب، وعيش اللحظة">
+<title>A1Chat Live</title><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar"><button class="icon-btn" id="menuBtn" aria-label="القائمة">☰</button><div class="brand"><img src="/assets/a1chat-lion-logo.png" alt="A1Chat"><div><b>A1Chat <span>LIVE</span></b><small>تواصل • العب • اربح</small></div></div><div class="top-actions"><button class="coin-pill" data-go="wallet">🪙 <strong id="topCoins">12,500</strong> <span>＋</span></button><button class="avatar-mini" data-go="profile">H</button></div></header>
+  <main id="view" class="view" aria-live="polite"></main>
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="nav-item active" data-go="home"><i>⌂</i><span>الرئيسية</span></button>
+    <button class="nav-item" data-go="friends"><i>♧</i><span>الأصدقاء</span></button>
+    <button class="nav-item crown" data-go="rooms"><i>♛</i><span>الغرف</span></button>
+    <button class="nav-item" data-go="messages"><i>▤</i><span>الرسائل</span><em>2</em></button>
+    <button class="nav-item" data-go="profile"><i>☻</i><span>حسابي</span></button>
+  </nav>
+</div>
+<div class="toast" id="toast"></div>
+<dialog id="modal" class="modal"><form method="dialog"><button class="modal-close" aria-label="إغلاق">×</button></form><div id="modalContent"></div></dialog>
+<script src="/app.js"></script>
+</body></html>
